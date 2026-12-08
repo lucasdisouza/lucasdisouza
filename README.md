@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/trilha2-light.svg">
-  <img alt="Mapa de aventura estilo Zelda com a trilha do Lucas, da implantação de sistemas de saúde ao código: integrações, pós em Engenharia de Software, automação em Python, Frangômetro e Painel Lucas Quest" src="assets/trilha2-dark.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/trilha3-light.svg">
+  <img alt="Mapa de aventura estilo Zelda com a trilha do Lucas, da implantação de sistemas de saúde ao código: integrações, pós em Engenharia de Software, automação em Python, Frangômetro e Painel Lucas Quest" src="assets/trilha3-dark.svg" width="900">
 </picture>
 
 # 🗺️ Oi, eu sou o Lucas
@@ -18,13 +18,13 @@ Levo sistemas de saúde (laboratórios e clínicas) do papel ao ar, com cerca de
 
 ## 📖 Minha história
 
-**⚔️ Capítulo I · A base (2014 a 2020)**
+**⚔️ Capítulo I · A base (2014 a 2020)**<br>
 Comecei em **2014 como Consultor de Projetos na ADM.JR (UEFS)**, fazendo diagnóstico de processos e propondo soluções para pequenas e médias empresas, com relacionamento e negociação direto com clientes. Em **2018** fui para a **ISAS** como auxiliar administrativo de uma unidade de saúde: registros médicos, atendimento ao público e o primeiro contato com a rotina da saúde.
 
-**🏰 Capítulo II · A implantação (2020 a 2024)**
+**🏰 Capítulo II · A implantação (2020 a 2024)**<br>
 Em **dezembro de 2020** entrei na Wisetech como **Analista de Sistemas Pleno** em sistemas laboratoriais: suporte técnico e funcional, chamados escalados (N2 e N3), análise de falhas, SQL e integrações SOAP/XML. Em **2022** fui reconhecido como **Profissional Destaque em Performance**. Em **2024** me formei em **Administração pela UEFS**.
 
-**🌅 Capítulo III · Nova era (2025 até hoje)**
+**🌅 Capítulo III · Nova era (2025 até hoje)**<br>
 Virei **Técnico de Implantação Pleno** e passei a cuidar do ciclo completo: análise, preparação de bases e cargas, parametrização, treinamento, Go Live e pós-Go Live.
 - 🏆 **Implantação simultânea de 14 unidades em 3 dias** (Softfy, 2025)
 - 🏆 **Cerca de 12 laboratórios e clínicas implantados** (mais de 10 implantações)
