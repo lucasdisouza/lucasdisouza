@@ -16,6 +16,13 @@ Levo sistemas de saúde (laboratórios e clínicas) do papel ao ar: já foram ce
 
 ---
 
+## 📖 Capítulos da jornada
+| Capítulo | Quando | O que aconteceu |
+|---|---|---|
+| **I · A base** | 2014 a 2020 | Primeiros anos na área administrativa (ADM.JR e ISAS) |
+| **II · A implantação** | 2020 a 2024 | Analista de Sistemas Pleno na Wisetech; **Profissional Destaque em Performance (2022)**; Bacharelado em Administração na UEFS (2024) |
+| **III · Nova era** | 2025 em diante | Técnico de Implantação Pleno (Softfy e Wisetech); pós em Engenharia de Software; Samsung Ocean; Painel Lucas Quest e Frangômetro |
+
 ## 🎒 Inventário (o que faço no dia a dia)
 - 🔌 Integrações REST, SOAP e arquivos XML/JSON entre sistemas e laboratórios de apoio: configuro e analiso
 - 🛡️ Suporte nível 2 e 3, chamados escalados, com GLPI e Trello
