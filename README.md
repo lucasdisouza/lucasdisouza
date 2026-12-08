@@ -21,7 +21,7 @@ Técnico de Implantação de Sistemas Pleno · Feira de Santana, BA
 ## 🏰 Dungeons (projetos)
 | Projeto | O que é | Stack | Status |
 |---|---|---|---|
-| 🐥 **Frangômetro** | Criei um app de dieta e treino com mascote de pintinho e humor ácido. Ele registra refeição por foto com IA e importa Strava e Hevy | TypeScript · Supabase · Cloudflare | Versão de teste |
+| 🐥 **[Frangômetro](https://github.com/lucasdisouza/frangometro)** | Criei um app de dieta e treino com mascote de pintinho e humor ácido. Ele registra refeição por foto com IA e importa Strava e Hevy | TypeScript · Supabase · Cloudflare | Versão de teste |
 | 🧭 **Painel Lucas Quest** | Montei meu painel pessoal: agenda, tarefas e pendências por cliente em formato de missões, com rotinas automatizadas por IA | Supabase · Google Agenda · Gmail · Strava | Uso diário |
 | 📝 **Simula Sebrae (Aplica+)** | Criei um simulado para o concurso do Sebrae 2026 no padrão Cebraspe (A a E), com caderno de questões por cargo e correção de redação com IA | HTML · JavaScript · IA | Versão inicial |
 | 🐍 **Automação de RAP e status report** | Automatizei meu relatório diário e o status report semanal: valido o formato, registro no portal e envio por e-mail, com travas contra duplicidade | Python | Em uso |
