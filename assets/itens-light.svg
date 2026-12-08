@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-label="Inventário de tecnologias: Python, SQL, JavaScript, TypeScript, Supabase, Cloudflare em uso; Power BI aprendendo; IA como ajudante">
+<style>text{font-family:'Courier New',ui-monospace,Menlo,monospace}.u{animation:g 3s ease-in-out infinite}@keyframes g{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.u{animation:none}}</style>
+<rect width="640" height="250" rx="8" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="bold" letter-spacing="2" fill="#8a6500">ITENS EQUIPADOS</text>
+<rect x="20" y="44" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="20" y="44" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:0.0s"/>
+<text x="90.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">Python</text>
+<text x="90.0" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="90.0" y="122" text-anchor="middle" font-size="11" fill="#4d5f50">RAP e automações</text>
+<rect x="170" y="44" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="170" y="44" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:0.3s"/>
+<text x="240.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">SQL</text>
+<text x="240.0" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="240.0" y="122" text-anchor="middle" font-size="11" fill="#4d5f50">consultas e BI</text>
+<rect x="320" y="44" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="320" y="44" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:0.6s"/>
+<text x="390.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">JavaScript</text>
+<text x="390.0" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="390.0" y="122" text-anchor="middle" font-size="11" fill="#4d5f50">scripts e app</text>
+<rect x="470" y="44" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="470" y="44" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:0.9s"/>
+<text x="540.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">TypeScript</text>
+<text x="540.0" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="540.0" y="122" text-anchor="middle" font-size="11" fill="#4d5f50">Frangômetro</text>
+<rect x="20" y="148" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="20" y="148" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:1.2s"/>
+<text x="90.0" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">Supabase</text>
+<text x="90.0" y="208" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="90.0" y="226" text-anchor="middle" font-size="11" fill="#4d5f50">banco e login</text>
+<rect x="170" y="148" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="170" y="148" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:1.5s"/>
+<text x="240.0" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">Cloudflare</text>
+<text x="240.0" y="208" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">em uso</text>
+<text x="240.0" y="226" text-anchor="middle" font-size="11" fill="#4d5f50">deploy e Workers</text>
+<rect x="320" y="148" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="320" y="148" width="140" height="92" rx="8" fill="none" stroke="#0f8a99" stroke-width="2.5" stroke-dasharray="6 4" style="animation-delay:1.8s"/>
+<text x="390.0" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">Power BI</text>
+<text x="390.0" y="208" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f8a99">aprendendo</text>
+<text x="390.0" y="226" text-anchor="middle" font-size="11" fill="#4d5f50">dados e painéis</text>
+<rect x="470" y="148" width="140" height="92" rx="8" fill="#fffbe6"/>
+<rect class="u" x="470" y="148" width="140" height="92" rx="8" fill="none" stroke="#b88700" stroke-width="2.5" style="animation-delay:2.1s"/>
+<text x="540.0" y="186" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e3a2a">IA</text>
+<text x="540.0" y="208" text-anchor="middle" font-size="12" font-weight="bold" fill="#b88700">ajudante</text>
+<text x="540.0" y="226" text-anchor="middle" font-size="11" fill="#4d5f50">eu reviso tudo</text>
+</svg>
