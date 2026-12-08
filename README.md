@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/trilha3-light.svg">
-  <img alt="Mapa de aventura estilo Zelda com a trilha do Lucas, da implantação de sistemas de saúde ao código: integrações, pós em Engenharia de Software, automação em Python, Frangômetro e Painel Lucas Quest" src="assets/trilha3-dark.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/trilha4-light.svg">
+  <img alt="Animação estilo Zelda com a trilha do Lucas, da implantação de sistemas de saúde ao código: Consultor de Projetos em 2014, Analista de Sistemas Pleno em 2020, Profissional Destaque em Performance em 2022, 14 unidades em 3 dias, cerca de 12 laboratórios e clínicas e projetos próprios em 2026" src="assets/trilha4-dark.svg" width="720">
 </picture>
 
 # 🗺️ Oi, eu sou o Lucas
