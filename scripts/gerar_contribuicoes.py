@@ -29,7 +29,7 @@ def empty():
     end = datetime.date.today()
     return {end - datetime.timedelta(days=i): 0 for i in range(364, -1, -1)}
 
-def build(days, dark):
+def build(days, dark, aguardando=False):
     pal = LV_DARK if dark else LV_LIGHT
     bg, txt, gold = ("#0d1117", "#e8f1e0", "#f3d34a") if dark else ("#ffffff", "#1e3a2a", "#8a6500")
     first = min(days)
@@ -52,7 +52,8 @@ def build(days, dark):
          '<style>text{font-family:\'Courier New\',ui-monospace,Menlo,monospace}</style>',
          f'<text x="{gx}" y="24" font-size="13" font-weight="bold" letter-spacing="2" fill="{gold}">RUPIAS DO ÚLTIMO ANO</text>']
     active = sum(1 for v in cells.values() if v > 0)
-    o.append(f'<text x="{W-gx}" y="24" text-anchor="end" font-size="12" fill="{txt}">{active} dias com contribuição</text>')
+    label = "atualiza todo dia, aguardando a 1ª execução" if aguardando else f"{active} dias com contribuição"
+    o.append(f'<text x="{W-gx}" y="24" text-anchor="end" font-size="12" fill="{txt}">{label}</text>')
     for (c, r), lv in sorted(cells.items(), key=lambda kv: when.get(kv[0], 0)):
         x, y = pos_xy(c, r)
         if lv == 0:
@@ -86,5 +87,5 @@ if __name__ == "__main__":
     if len(days) < 300:
         sys.exit("Calendário de contribuições não encontrado; nada foi alterado.")
     for dark, name in ((True, "dark"), (False, "light")):
-        open(f"{out}/contribuicoes-{name}.svg", "w", encoding="utf-8").write(build(days, dark))
+        open(f"{out}/contribuicoes-{name}.svg", "w", encoding="utf-8").write(build(days, dark, "--vazio" in sys.argv))
     print("ok", len(days), "dias")

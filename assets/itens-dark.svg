@@ -11,7 +11,7 @@
 <rect class="u" x="170" y="44" width="140" height="92" rx="8" fill="none" stroke="#f3d34a" stroke-width="2.5" style="animation-delay:0.3s"/>
 <text x="240.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8f1e0">SQL</text>
 <text x="240.0" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#f3d34a">em uso</text>
-<text x="240.0" y="122" text-anchor="middle" font-size="11" fill="#b9c7d6">consultas e relatórios</text>
+<text x="240.0" y="122" text-anchor="middle" font-size="11" fill="#b9c7d6">consultas e BI</text>
 <rect x="320" y="44" width="140" height="92" rx="8" fill="#14203a"/>
 <rect class="u" x="320" y="44" width="140" height="92" rx="8" fill="none" stroke="#f3d34a" stroke-width="2.5" style="animation-delay:0.6s"/>
 <text x="390.0" y="82" text-anchor="middle" font-size="19" font-weight="bold" fill="#e8f1e0">JavaScript</text>
