@@ -10,6 +10,7 @@ Uso: python3 gerar_contribuicoes.py <usuario> <pasta_saida> [--vazio]
 import re, sys, datetime, urllib.request, html
 
 CELL, PITCH, T = 10, 12, 42
+TOTAL = None
 LV_DARK = ["#26364f", "#2fbf71", "#38d6c4", "#f3d34a", "#ff9f43"]
 LV_LIGHT = ["#d7e3d0", "#2fa866", "#1fa0b0", "#d9a400", "#e0702a"]
 
@@ -17,12 +18,24 @@ def fetch(user):
     req = urllib.request.Request(f"https://github.com/users/{user}/contributions",
                                  headers={"User-Agent": "readme-zelda-contribs"})
     page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
-    days = {}
+    days, ids = {}, {}
     for tag in re.findall(r"<td[^>]*>", page):
         d = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
         l = re.search(r'data-level="(\d)"', tag)
+        i = re.search(r'id="(contribution-day-component-[\d-]+)"', tag)
         if d and l:
-            days[datetime.date.fromisoformat(d.group(1))] = int(l.group(1))
+            day = datetime.date.fromisoformat(d.group(1))
+            days[day] = int(l.group(1))
+            if i:
+                ids[i.group(1)] = day
+    # Mesmo número do GitHub: soma das contribuições de cada dia (tooltips da página).
+    total = 0
+    for tid, text in re.findall(r'<tool-tip[^>]*for="(contribution-day-component-[\d-]+)"[^>]*>([^<]*)</tool-tip>', page):
+        m = re.match(r"\s*(\d+) contribution", text)
+        if m and tid in ids:
+            total += int(m.group(1))
+    global TOTAL
+    TOTAL = total or None
     return days
 
 def empty():
@@ -52,7 +65,12 @@ def build(days, dark, aguardando=False):
          '<style>text{font-family:\'Courier New\',ui-monospace,Menlo,monospace}</style>',
          f'<text x="{gx}" y="24" font-size="13" font-weight="bold" letter-spacing="2" fill="{gold}">RUPIAS DO ÚLTIMO ANO</text>']
     active = sum(1 for v in cells.values() if v > 0)
-    label = "atualiza todo dia, aguardando a 1ª execução" if aguardando else f"{active} dias com contribuição"
+    if aguardando:
+        label = "atualiza todo dia, aguardando a 1ª execução"
+    elif TOTAL:
+        label = f"{TOTAL} contribuições no último ano"
+    else:
+        label = f"{active} dias com contribuição"
     o.append(f'<text x="{W-gx}" y="24" text-anchor="end" font-size="12" fill="{txt}">{label}</text>')
     for (c, r), lv in sorted(cells.items(), key=lambda kv: when.get(kv[0], 0)):
         x, y = pos_xy(c, r)
