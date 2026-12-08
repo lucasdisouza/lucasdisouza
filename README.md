@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/trilha-light.svg">
-  <img alt="Mapa de aventura estilo Zelda com a trilha do Lucas: implantação de sistemas de saúde, integrações, pós em Engenharia de Software, Samsung Ocean, Painel Lucas Quest e Frangômetro" src="assets/trilha-dark.svg" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trilha2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/trilha2-light.svg">
+  <img alt="Mapa de aventura estilo Zelda com a trilha do Lucas: implantação de sistemas de saúde, integrações, pós em Engenharia de Software, Samsung Ocean, Painel Lucas Quest e Frangômetro" src="assets/trilha2-dark.svg" width="900">
 </picture>
 
 # 🗺️ Oi, eu sou o Lucas
