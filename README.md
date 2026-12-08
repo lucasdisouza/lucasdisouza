@@ -16,12 +16,18 @@ Levo sistemas de saúde (laboratórios e clínicas) do papel ao ar: já foram ce
 
 ---
 
-## 📖 Capítulos da jornada
-| Capítulo | Quando | O que aconteceu |
-|---|---|---|
-| **I · A base** | 2014 a 2020 | Primeiros anos na área administrativa (ADM.JR e ISAS) |
-| **II · A implantação** | 2020 a 2024 | Analista de Sistemas Pleno na Wisetech; **Profissional Destaque em Performance (2022)**; Bacharelado em Administração na UEFS (2024) |
-| **III · Nova era** | 2025 em diante | Técnico de Implantação Pleno (Softfy e Wisetech); pós em Engenharia de Software; Samsung Ocean; Painel Lucas Quest e Frangômetro |
+## 📖 Minha história
+
+**⚔️ Capítulo I · A base (2014 a 2020)**
+Comecei na área administrativa, primeiro na ADM.JR e depois na ISAS.
+
+**🏰 Capítulo II · A implantação (2020 a 2024)**
+Em dezembro de 2020 entrei na Wisetech como Analista de Sistemas Pleno e mergulhei no mundo da saúde: sistemas para laboratórios e clínicas. Em 2022 fui **Profissional Destaque em Performance**. Em 2024 me formei em Administração pela UEFS.
+
+**🌅 Capítulo III · Nova era (2025 até hoje)**
+Virei Técnico de Implantação Pleno (Softfy e, desde outubro de 2025, de volta à Wisetech). Já são **cerca de 12 laboratórios e clínicas no ar**, com integrações REST, SOAP e XML e chamados escalados (N2 e N3). Concluí a pós em Engenharia de Software, fiz a trilha da Samsung Ocean e comecei a construir os meus próprios projetos: o Painel Lucas Quest e o Frangômetro.
+
+**🗝️ Próxima fase:** Python e dados, para automatizar o que hoje se repete na implantação.
 
 ## 🎒 Inventário (o que faço no dia a dia)
 - 🔌 Integrações REST, SOAP e arquivos XML/JSON entre sistemas e laboratórios de apoio: configuro e analiso
