@@ -8,9 +8,9 @@
 
 # 🗺️ Oi, eu sou o Lucas
 
-### Levo sistemas de saúde do papel ao ar. Agora estou levando isso para o código.
+### Construo apps e automações que resolvem problema real.
 
-Técnico de Implantação de Sistemas Pleno · Feira de Santana, BA
+Desenvolvimento com IA · TypeScript · Python · Supabase · Cloudflare · Feira de Santana, BA
 
 | 🏆 **14 unidades em 3 dias** | 🏥 **~12 laboratórios e clínicas** | ⭐ **Destaque em Performance** |
 |:---:|:---:|:---:|
@@ -21,7 +21,7 @@ Técnico de Implantação de Sistemas Pleno · Feira de Santana, BA
 ## 🏰 Dungeons (projetos)
 | Projeto | O que é | Stack | Status |
 |---|---|---|---|
-| 🐥 **[Frangômetro](https://github.com/lucasdisouza/frangometro-app)** | Criei um app de dieta e treino com mascote de pintinho e humor ácido. Ele registra refeição por foto com IA e importa Strava e Hevy | TypeScript · Supabase · Cloudflare | Versão de teste |
+| 🐥 **[Frangômetro](https://github.com/lucasdisouza/frangometro-app)** | App de dieta e treino no ar: refeição por foto com IA, Strava e Hevy, micronutrientes, aviso de descanso e mascote de pintinho | TypeScript · Supabase · Cloudflare | [Testar](https://frangometro.frangometro.workers.dev) |
 | 🧭 **Painel Lucas Quest** | Montei meu painel pessoal: agenda, tarefas e pendências por cliente em formato de missões, com rotinas automatizadas por IA | Supabase · Google Agenda · Gmail · Strava | Uso diário |
 | 📝 **Simula Sebrae (Aplica+)** | Criei um simulado para o concurso do Sebrae 2026 no padrão Cebraspe (A a E), com caderno de questões por cargo e correção de redação com IA | HTML · JavaScript · IA | Versão inicial |
 | 🐍 **Automação de RAP e status report** | Automatizei meu relatório diário e o status report semanal: valido o formato, registro no portal e envio por e-mail, com travas contra duplicidade | Python | Em uso |
@@ -65,6 +65,8 @@ Virei Técnico de Implantação Pleno (Softfy e, desde out/2025, Wisetech) e pas
 </details>
 
 <div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/lucas-nunes002)
 
 <sub>Arte de fã inspirada em Zelda, feita por mim, sem arte oficial. The Legend of Zelda é marca da Nintendo.</sub>
 
